@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.maquinaturingfx.TuringController">
+    <children>
+        <TextField fx:id="txtEntrada" layoutX="251.0" layoutY="89.0" />
+        <Button fx:id="btnCargar" layoutX="121.0" layoutY="88.0" mnemonicParsing="false" onAction="#onCargarClick" text="Cargar Cinta" textFill="#4067db">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <HBox fx:id="cintaHBox" layoutX="185.0" layoutY="232.0" prefHeight="100.0" prefWidth="200.0" />
+        <Button fx:id="btnPaso" layoutX="184.0" layoutY="151.0" mnemonicParsing="false" onAction="#onPasoClick" text="Paso a Paso" textFill="#4067db">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnReiniciar" layoutX="193.0" layoutY="186.0" mnemonicParsing="false" onAction="#onReiniciarClick" text="Reiniciar" textFill="#4067db">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Label fx:id="lblEstado" layoutX="285.0" layoutY="154.0" text="Estado: q0&quot;">
+            <font>
+                <Font name="Bell MT" size="17.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblCabezal" layoutX="289.0" layoutY="189.0" text="Posición: 0">
+            <font>
+                <Font name="Bell MT" size="16.0" />
+            </font>
+        </Label>
+        <Label layoutX="213.0" layoutY="14.0" text="MAQUINA TURING" textFill="#4eb14b">
+            <font>
+                <Font name="Arial Rounded MT Bold" size="19.0" />
+            </font>
+        </Label>
+      <ComboBox fx:id="comboEjercicios" layoutX="34.0" layoutY="126.0" prefWidth="150.0" />
+    </children>
+</AnchorPane>
